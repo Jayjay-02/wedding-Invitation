@@ -1,0 +1,1377 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Leny & Jason Wedding Invitation</title>
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Cormorant+Garamond:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+
+<style>
+
+/* ===================================================== */
+/* ROOT COLORS */
+/* ===================================================== */
+
+:root{
+
+    --primary:#8B1E3F;
+    --secondary:#B76E79;
+    --gold:#D4AF37;
+
+    --white:#ffffff;
+
+    --soft-white:rgba(255,255,255,0.92);
+
+}
+
+/* ===================================================== */
+/* GLOBAL */
+/* ===================================================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:#050505;
+
+    color:white;
+
+    overflow-x:hidden;
+
+    font-family:'Cormorant Garamond', serif;
+}
+
+/* ===================================================== */
+/* HERO */
+/* ===================================================== */
+
+.hero{
+
+    min-height:100vh;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.50),
+        rgba(0,0,0,0.50)
+    ),
+    url('pic_one.png');
+
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    padding:20px;
+}
+
+.hero-card{
+
+    width:100%;
+    max-width:850px;
+
+    text-align:center;
+
+    padding:80px 40px;
+
+    border-radius:40px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(8px);
+
+    border:1px solid rgba(255,255,255,0.12);
+
+    box-shadow:
+    0 25px 70px rgba(0,0,0,0.45);
+}
+
+.hero-title{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:6rem;
+
+    background:
+    linear-gradient(
+        135deg,
+        white,
+        var(--gold),
+        white
+    );
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+}
+
+.hero-subtitle{
+
+    margin-top:20px;
+
+    font-size:1.35rem;
+
+    line-height:2;
+
+    color:var(--soft-white);
+
+    font-family:'Playfair Display', serif;
+}
+
+/* ===================================================== */
+/* STORY SECTION */
+/* ===================================================== */
+
+.story-section{
+
+    padding:100px 20px;
+
+    background:
+    linear-gradient(
+        to bottom,
+        #050505,
+        #120305
+    );
+}
+
+.story-container{
+
+    max-width:1300px;
+
+    margin:auto;
+}
+
+/* IMAGE */
+
+.story-image-wrapper{
+
+    position:relative;
+
+    width:100%;
+
+    border-radius:40px;
+
+    overflow:hidden;
+
+    box-shadow:
+    0 25px 70px rgba(0,0,0,0.45);
+
+    border:1px solid rgba(255,255,255,0.08);
+}
+
+.story-image{
+
+    width:100%;
+
+    height:auto;
+
+    max-height:85vh;
+
+    object-fit:contain;
+
+    display:block;
+
+    background:#000;
+
+    transition:
+    transform 8s ease;
+}
+
+/* SLOW ZOOM */
+
+.story-image.zoom{
+
+    transform:scale(1.04);
+}
+
+/* IMAGE OVERLAY */
+
+.story-image-wrapper::after{
+
+    content:'';
+
+    position:absolute;
+
+    inset:0;
+
+    background:
+    linear-gradient(
+        to top,
+        rgba(0,0,0,0.30),
+        rgba(0,0,0,0.05),
+        rgba(0,0,0,0.20)
+    );
+
+}
+
+/* DESCRIPTION CARD */
+
+.story-content{
+
+    width:92%;
+
+    margin:auto;
+
+    margin-top:-70px;
+
+    position:relative;
+
+    z-index:5;
+
+    background:
+    rgba(18,3,5,0.55);
+
+    backdrop-filter:blur(12px);
+
+    border:
+    1px solid rgba(255,255,255,0.10);
+
+    border-radius:35px;
+
+    padding:55px;
+
+    box-shadow:
+    0 20px 60px rgba(0,0,0,0.45);
+}
+
+/* TITLE */
+
+.story-title{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:4.5rem;
+
+    text-align:center;
+
+    margin-bottom:20px;
+
+    background:
+    linear-gradient(
+        135deg,
+        white,
+        var(--gold),
+        white
+    );
+
+    -webkit-background-clip:text;
+    background-clip:text;
+
+    color:transparent;
+}
+
+/* DESCRIPTION */
+
+.story-description{
+
+    max-width:900px;
+
+    margin:auto;
+
+    font-size:1.35rem;
+
+    line-height:2.1;
+
+    text-align:center;
+
+    color:rgba(255,255,255,0.92);
+}
+
+/* NEXT BUTTON */
+
+.next-btn{
+
+    margin-top:40px;
+
+    border:none;
+
+    padding:16px 45px;
+
+    border-radius:60px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color:white;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    transition:0.4s ease;
+
+    box-shadow:
+    0 10px 30px rgba(139,30,63,0.45);
+}
+
+.next-btn:hover{
+
+    transform:
+    translateY(-5px)
+    scale(1.03);
+}
+
+/* ===================================================== */
+/* DETAILS */
+/* ===================================================== */
+
+.details-section{
+
+    padding:90px 20px;
+}
+
+.section-card{
+
+    max-width:1200px;
+
+    margin:auto;
+
+    background:rgba(255,255,255,0.06);
+
+    backdrop-filter:blur(10px);
+
+    border:1px solid rgba(255,255,255,0.08);
+
+    border-radius:35px;
+
+    padding:55px;
+}
+
+.section-title{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:4rem;
+
+    text-align:center;
+
+    margin-bottom:40px;
+
+    color:white;
+}
+
+.details-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:25px;
+}
+
+.detail-box{
+
+    background:rgba(255,255,255,0.05);
+
+    border-radius:25px;
+
+    padding:35px;
+
+    text-align:center;
+
+    transition:0.4s ease;
+}
+
+.detail-box:hover{
+
+    transform:translateY(-5px);
+}
+
+.detail-icon{
+
+    font-size:2.8rem;
+
+    color:var(--gold);
+
+    margin-bottom:15px;
+}
+
+.detail-title{
+
+    font-size:1.2rem;
+
+    font-weight:700;
+
+    margin-bottom:10px;
+}
+
+.detail-info{
+
+    font-size:1.1rem;
+
+    color:var(--soft-white);
+
+    line-height:1.8;
+}
+
+/* ===================================================== */
+/* PEOPLE */
+/* ===================================================== */
+
+.people-section{
+
+    padding:90px 20px;
+}
+
+.people-grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:30px;
+}
+
+.people-card{
+
+    background:rgba(255,255,255,0.05);
+
+    border-radius:25px;
+
+    padding:35px;
+}
+
+.people-card h3{
+
+    color:var(--gold);
+
+    margin-bottom:20px;
+
+    font-family:'Playfair Display', serif;
+}
+
+.people-card p{
+
+    margin-bottom:12px;
+
+    font-size:1.1rem;
+
+    color:var(--soft-white);
+}
+
+/* ===================================================== */
+/* RSVP */
+/* ===================================================== */
+
+.rsvp{
+
+    padding:100px 20px;
+
+    background:
+    linear-gradient(
+        rgba(0,0,0,0.65),
+        rgba(0,0,0,0.65)
+    ),
+    url('pic_one.png');
+
+    background-size:cover;
+    background-position:center;
+    background-attachment:fixed;
+}
+
+.rsvp-card{
+
+    max-width:700px;
+
+    margin:auto;
+
+    text-align:center;
+
+    padding:65px 35px;
+
+    border-radius:35px;
+
+    background:rgba(255,255,255,0.08);
+
+    backdrop-filter:blur(8px);
+
+    border:1px solid rgba(255,255,255,0.12);
+}
+
+.rsvp-title{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:4rem;
+
+    margin-bottom:20px;
+}
+
+.rsvp-text{
+
+    font-size:1.2rem;
+
+    line-height:2;
+
+    color:var(--soft-white);
+}
+
+.rsvp-btn{
+
+    margin-top:30px;
+
+    border:none;
+
+    padding:18px 55px;
+
+    border-radius:50px;
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color:white;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+}
+
+/* ===================================================== */
+/* FOOTER */
+/* ===================================================== */
+
+.footer{
+
+    background:#120305;
+
+    text-align:center;
+
+    padding:50px 20px;
+}
+
+.footer p{
+
+    color:var(--soft-white);
+
+    margin:10px 0;
+}
+
+/* ===================================================== */
+/* MODAL */
+/* ===================================================== */
+
+.modal-content{
+
+    border:none;
+
+    border-radius:30px;
+
+    overflow:hidden;
+}
+
+.modal-header{
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+
+    color:white;
+}
+
+.modal-title{
+
+    font-family:'Great Vibes', cursive;
+
+    font-size:2.5rem;
+}
+
+.modal-body{
+
+    background:#fff8f7;
+
+    padding:35px;
+}
+
+.form-control{
+
+    border-radius:15px;
+
+    padding:14px 18px;
+
+    border:2px solid var(--secondary);
+}
+
+.form-control:focus{
+
+    border-color:var(--primary);
+
+    box-shadow:none;
+}
+
+.choice-btn{
+
+    width:100%;
+
+    border:none;
+
+    border-radius:40px;
+
+    padding:14px 25px;
+
+    color:white;
+
+    font-weight:600;
+}
+
+.attend-btn{
+
+    background:
+    linear-gradient(
+        135deg,
+        var(--primary),
+        var(--secondary)
+    );
+}
+
+.decline-btn{
+
+    background:
+    linear-gradient(
+        135deg,
+        #777,
+        #999
+    );
+}
+
+/* ===================================================== */
+/* MOBILE */
+/* ===================================================== */
+
+@media(max-width:768px){
+
+    .hero-title{
+        font-size:3.8rem;
+    }
+
+    .hero-subtitle{
+        font-size:1rem;
+    }
+
+    .story-section{
+        padding:60px 15px;
+    }
+
+    .story-image-wrapper{
+        border-radius:25px;
+    }
+
+    .story-image{
+
+        max-height:55vh;
+
+        object-fit:cover;
+    }
+
+    .story-content{
+
+        width:95%;
+
+        margin-top:-40px;
+
+        padding:30px 22px;
+
+        border-radius:25px;
+    }
+
+    .story-title{
+
+        font-size:3rem;
+    }
+
+    .story-description{
+
+        font-size:1.05rem;
+
+        line-height:1.9;
+    }
+
+    .details-grid{
+        grid-template-columns:1fr;
+    }
+
+    .people-grid{
+        grid-template-columns:1fr;
+    }
+
+    .section-title{
+        font-size:3rem;
+    }
+
+    .next-btn,
+    .rsvp-btn{
+        width:100%;
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero-title{
+        font-size:3rem;
+    }
+
+    .story-title{
+        font-size:2.5rem;
+    }
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<!-- ===================================================== -->
+<!-- HERO -->
+<!-- ===================================================== -->
+
+<section class="hero">
+
+<div class="hero-card">
+
+<h1 class="hero-title">
+Leny & Jason
+</h1>
+
+<p class="hero-subtitle">
+
+Together with their families,<br>
+invite you to celebrate their marriage
+
+</p>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- STORY -->
+<!-- ===================================================== -->
+
+<section class="story-section">
+
+<div class="story-container">
+
+<div class="story-image-wrapper">
+
+<img
+id="storyImage"
+src="2.jpg"
+class="story-image zoom">
+
+</div>
+
+<div class="story-content">
+
+<h2
+class="story-title"
+id="storyTitle">
+
+Our Love Story
+
+</h2>
+
+<p
+class="story-description"
+id="storyDescription">
+
+Every love story is beautiful,
+but ours is our favorite.
+
+From the moment we met,
+we knew our hearts belonged together.
+
+Through every laugh,
+every adventure,
+and every quiet moment,
+our love became stronger every day.
+
+</p>
+
+<div class="text-center">
+
+<button
+class="next-btn"
+onclick="nextStory()">
+
+NEXT STORY →
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- WEDDING DETAILS -->
+<!-- ===================================================== -->
+
+<section class="details-section">
+
+<div class="section-card">
+
+<h2 class="section-title">
+Wedding Details
+</h2>
+
+<div class="details-grid">
+
+<div class="detail-box">
+
+<div class="detail-icon">
+<i class="bi bi-calendar-heart"></i>
+</div>
+
+<div class="detail-title">
+Date
+</div>
+
+<div class="detail-info">
+Saturday, June 15, 2027
+</div>
+
+</div>
+
+<div class="detail-box">
+
+<div class="detail-icon">
+<i class="bi bi-clock"></i>
+</div>
+
+<div class="detail-title">
+Time
+</div>
+
+<div class="detail-info">
+4:00 PM – Sunset Ceremony
+</div>
+
+</div>
+
+<div class="detail-box">
+
+<div class="detail-icon">
+<i class="bi bi-geo-alt"></i>
+</div>
+
+<div class="detail-title">
+Venue
+</div>
+
+<div class="detail-info">
+
+Grand Garden Estate<br>
+123 Wedding Lane<br>
+Romance City
+
+</div>
+
+</div>
+
+<div class="detail-box">
+
+<div class="detail-icon">
+<i class="bi bi-person-hearts"></i>
+</div>
+
+<div class="detail-title">
+Attire
+</div>
+
+<div class="detail-info">
+Formal / Cocktail Attire
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- MAJOR SPONSORS -->
+<!-- ===================================================== -->
+
+<section class="people-section">
+
+<div class="section-card">
+
+<h2 class="section-title">
+Major Sponsors
+</h2>
+
+<div class="people-grid">
+
+<div class="people-card">
+
+<h3>
+Principal Sponsors
+</h3>
+
+<p>Mr.  Marcos & Mrs.  Marcos</p>
+<p>Mr. Duterte & Mrs. Duterte</p>
+<p>Mr. Rumualdez & Mrs. Rumualdez</p>
+
+</div>
+
+<div class="people-card">
+
+<h3>
+Secondary Sponsors
+</h3>
+
+<p>Candle Sponsors – Kevin & Andrea</p>
+<p>Veil Sponsors – John & Camille</p>
+<p>Cord Sponsors – Ethan & Sophia</p>
+<p>Ring Bearer – Liam Parker</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- BRIDESMAIDS -->
+<!-- ===================================================== -->
+
+<section class="people-section">
+
+<div class="section-card">
+
+<h2 class="section-title">
+Bridesmaids & Partners
+</h2>
+
+<div class="people-grid">
+
+<div class="people-card">
+
+<h3>
+Bridesmaids
+</h3>
+
+<p>andrea brillantes</p>
+<p>katryn bernardo</p>
+<p>Liza Siguerra</p>
+<p>Nancy Momoland</p>
+
+
+</div>
+
+<div class="people-card">
+
+<h3>
+Partners
+</h3>
+
+<p>Jay </p>
+<p>kim</p>
+<p>jason</p>
+<p>georgee</p>
+<p>jay</p>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- RSVP -->
+<!-- ===================================================== -->
+
+<section class="rsvp">
+
+<div class="rsvp-card">
+
+<h2 class="rsvp-title">
+RSVP
+</h2>
+
+<p class="rsvp-text">
+
+Please respond by June 1, 2026.<br>
+We cannot wait to celebrate with you.
+
+</p>
+
+<button
+class="rsvp-btn"
+data-bs-toggle="modal"
+data-bs-target="#rsvpModal">
+
+RSVP NOW
+
+</button>
+
+</div>
+
+</section>
+
+<!-- ===================================================== -->
+<!-- FOOTER -->
+<!-- ===================================================== -->
+
+<footer class="footer">
+
+<p>
+We kindly request your presence
+to share in our joy.
+</p>
+
+<p>
+© 2026 Leny & Jason Wedding Celebration
+</p>
+
+</footer>
+
+<!-- ===================================================== -->
+<!-- RSVP MODAL -->
+<!-- ===================================================== -->
+
+<div class="modal fade" id="rsvpModal">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-header">
+
+<h5 class="modal-title">
+Wedding RSVP
+</h5>
+
+<button
+type="button"
+class="btn-close btn-close-white"
+data-bs-dismiss="modal">
+</button>
+
+</div>
+
+<div class="modal-body">
+
+<form id="rsvpForm">
+
+<div class="mb-3">
+
+<label class="form-label">
+Your Name
+</label>
+
+<input
+type="text"
+class="form-control"
+id="guestName"
+required>
+
+</div>
+
+<div class="mb-4">
+
+<label class="form-label mb-3">
+Will you attend?
+</label>
+
+<div class="row g-2">
+
+<div class="col-6">
+
+<button
+type="button"
+class="choice-btn attend-btn"
+onclick="setAttendance('Attending')">
+
+<i class="bi bi-check-circle"></i>
+Attending
+
+</button>
+
+</div>
+
+<div class="col-6">
+
+<button
+type="button"
+class="choice-btn decline-btn"
+onclick="setAttendance('Cannot Attend')">
+
+<i class="bi bi-x-circle"></i>
+Cannot Attend
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+<div class="text-center">
+
+<button
+type="submit"
+class="rsvp-btn">
+
+Submit RSVP
+
+</button>
+
+</div>
+
+</form>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===================================================== -->
+<!-- CONFIRMATION MODAL -->
+<!-- ===================================================== -->
+
+<div class="modal fade" id="confirmationModal">
+
+<div class="modal-dialog modal-dialog-centered">
+
+<div class="modal-content">
+
+<div class="modal-body text-center p-5">
+
+<h2
+style="
+font-family:'Great Vibes',cursive;
+font-size:3rem;
+">
+
+Thank You!
+
+</h2>
+
+<p
+id="confirmationMessage"
+style="
+font-size:1.2rem;
+line-height:2;
+color:#333;
+">
+</p>
+
+<button
+class="rsvp-btn"
+data-bs-dismiss="modal">
+
+Close
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+<!-- ===================================================== -->
+<!-- SCRIPT -->
+<!-- ===================================================== -->
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+<script>
+
+/* ===================================================== */
+/* STORIES */
+/* ===================================================== */
+
+const stories = [
+
+{
+    image:"2.jpg",
+
+    title:"Our Love Story",
+
+    description:`
+    Every love story is beautiful,
+    but ours is our favorite.
+
+    From the moment we met,
+    we knew our hearts belonged together.
+    `
+},
+
+{
+    image:"3.jpg",
+
+    title:"The Proposal",
+
+    description:`
+    Beneath a sky filled with stars,
+    Jason asked the question
+    that changed their lives forever.
+    `
+},
+
+{
+    image:"4.jpg",
+
+    title:"The Proposal",
+
+    description:`
+    Surrounded by family,
+    friends,
+    and unforgettable memories,
+    we begin our forever together.
+    `
+},
+
+{
+    image:"5.jpg",
+
+    title:"Celebration",
+
+    description:`
+    Let the music play,
+    let the lights shine,
+    and let the memories begin.
+    `
+}
+
+];
+
+let current = 0;
+
+function nextStory(){
+
+    current++;
+
+    if(current >= stories.length){
+        current = 0;
+    }
+
+    const image =
+    document.getElementById('storyImage');
+
+    image.classList.remove('zoom');
+
+    setTimeout(() => {
+
+        image.src = stories[current].image;
+
+        document.getElementById('storyTitle')
+        .innerText = stories[current].title;
+
+        document.getElementById('storyDescription')
+        .innerText = stories[current].description;
+
+        image.classList.add('zoom');
+
+    }, 300);
+
+}
+
+/* ===================================================== */
+/* RSVP */
+/* ===================================================== */
+
+let attendance = "Attending";
+
+function setAttendance(status){
+
+    attendance = status;
+}
+
+document
+.getElementById('rsvpForm')
+.addEventListener('submit', function(e){
+
+    e.preventDefault();
+
+    const guestName =
+    document.getElementById('guestName').value;
+
+    const message = attendance === "Attending"
+
+    ? `
+    Thank you ${guestName}!
+
+    Your RSVP has been recorded successfully.
+
+    We are excited to celebrate with you.
+    `
+
+    : `
+    Thank you ${guestName}.
+
+    Your RSVP has been recorded successfully.
+
+    You will surely be missed.
+    `;
+
+    document
+    .getElementById('confirmationMessage')
+    .innerText = message;
+
+    bootstrap.Modal
+    .getInstance(
+        document.getElementById('rsvpModal')
+    ).hide();
+
+    new bootstrap.Modal(
+        document.getElementById('confirmationModal')
+    ).show();
+
+    this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
+
